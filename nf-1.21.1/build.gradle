@@ -44,7 +44,7 @@ tasks.named('jar') {
     dependsOn tasks.named('copyCoreClasses')
     duplicatesStrategy = DuplicatesStrategy.EXCLUDE
     // 最终产物名：worldreplay-0.1.0-1.21.1-neoforge.jar
-    archiveFileName = "worldreplay-${version}-1.21.1-neoforge.jar"
+    archiveFileName = "world-replay-${version}-1.21.1-neoforge.jar"
 }
 
 tasks.withType(JavaCompile).configureEach {
@@ -59,7 +59,7 @@ processResources {
             neo_version            : project.neo_version,
             neo_version_range      : '[21.1.0,)',
             mod_id                 : 'worldreplay',
-            mod_name               : 'WorldReplay',
+            mod_name               : 'World Replay',
             mod_license            : 'All Rights Reserved',
             mod_version            : project.version,
             mod_authors            : 'WorldReplay',

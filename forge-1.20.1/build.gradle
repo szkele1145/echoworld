@@ -52,7 +52,7 @@ processResources {
             forge_version          : '47.4.28',
             forge_version_range    : '[47,)',
             mod_id                 : 'worldreplay',
-            mod_name               : 'WorldReplay',
+            mod_name               : 'World Replay',
             mod_license            : 'All Rights Reserved',
             mod_version            : project.version,
             mod_authors            : 'WorldReplay',
@@ -65,7 +65,7 @@ processResources {
 }
 
 jar {
-    archiveFileName = "worldreplay-${version}-1.20.1-forge.jar"
+    archiveFileName = "world-replay-${version}-1.20.1-forge.jar"
     manifest {
         attributes([
                 'Specification-Title'     : 'worldreplay',

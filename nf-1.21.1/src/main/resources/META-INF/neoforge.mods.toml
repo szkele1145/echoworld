@@ -4,22 +4,22 @@ license="All Rights Reserved"
 issueTrackerURL=""
 
 [[mods]]
-modId="worldreplay"
+modId="world-replay"
 version="${mod_version}"
-displayName="WorldReplay"
+displayName="World Replay"
 authors="WorldReplay"
 description='''
 Full behavior recording and replay for Minecraft worlds: block changes, entity movement, and container operations.
 '''
 
-[[dependencies.worldreplay]]
+[[dependencies.world-replay]]
 modId="neoforge"
 type="required"
 versionRange="[21.1.0,)"
 ordering="NONE"
 side="BOTH"
 
-[[dependencies.worldreplay]]
+[[dependencies.world-replay]]
 modId="minecraft"
 type="required"
 versionRange="[1.21.1,1.22)"

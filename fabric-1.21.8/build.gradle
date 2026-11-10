@@ -38,7 +38,7 @@ tasks.named('jar') {
 }
 
 tasks.named('remapJar') {
-    archiveFileName = "worldreplay-${version}-1.21.8-fabric.jar"
+    archiveFileName = "world-replay-${version}-1.21.8-fabric.jar"
 }
 
 tasks.withType(JavaCompile).configureEach {

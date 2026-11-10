@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "id": "worldreplay",
+  "id": "world-replay",
   "version": "${version}",
-  "name": "WorldReplay",
+  "name": "World Replay",
   "description": "Full behavior recording and replay for Minecraft worlds: block changes, entity movement, and container operations.",
   "authors": ["WorldReplay"],
   "license": "All Rights Reserved",
