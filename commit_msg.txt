@@ -1,5 +1,3 @@
-Revert naming to original format
+Update version to 0.3.8
 
-- modId: worldreplay / glowtrack / sablefix (no hyphens)
-- name: WorldReplay / GlowTrack / Sable Fix Core
-- JAR: worldreplay-<ver>-<mc>-<loader>.jar / glowtrack-<ver>-<mc>-<loader>.jar
+- All 9 platforms: 0.3.7 -> 0.3.8
