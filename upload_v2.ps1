@@ -1,4 +1,4 @@
-﻿param(
+param(
     [Parameter(Mandatory = $true)][string]$Version,
     [Parameter(Mandatory = $true)][string]$Changelog,
     [string]$JarPath,
@@ -16,6 +16,8 @@ if (-not $JarPath) {
         $JarPath = Join-Path $root "nf-1.21.1\build\libs\worldreplay-$Version-1.21.1-neoforge.jar"
     } elseif ($Loaders[0] -eq 'fabric') {
         $JarPath = Join-Path $root "fabric-$($GameVersions[0])\build\libs\worldreplay-$Version-$($GameVersions[0])-fabric.jar"
+    } elseif ($Loaders[0] -eq 'forge') {
+        $JarPath = Join-Path $root "forge-$($GameVersions[0])\build\libs\worldreplay-$Version-$($GameVersions[0])-forge.jar"
     } else {
         throw "unknown loader: $($Loaders[0])"
     }

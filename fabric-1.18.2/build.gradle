@@ -42,7 +42,7 @@ tasks.named('jar') {
 
 // Loom 交付的主产物是 remapJar，产物名在这里定
 tasks.named('remapJar') {
-    archiveFileName = "world-replay-${version}-1.18.2-fabric.jar"
+    archiveFileName = "worldreplay-${version}-1.18.2-fabric.jar"
 }
 
 tasks.withType(JavaCompile).configureEach {

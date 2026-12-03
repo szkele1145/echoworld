@@ -1,0 +1,5 @@
+Revert naming to original format
+
+- modId: worldreplay / glowtrack / sablefix (no hyphens)
+- name: WorldReplay / GlowTrack / Sable Fix Core
+- JAR: worldreplay-<ver>-<mc>-<loader>.jar / glowtrack-<ver>-<mc>-<loader>.jar
