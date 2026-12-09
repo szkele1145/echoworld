@@ -14,7 +14,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 /**
- * 客户端网络包处理器（Fabric 1.21.8）。
+ * 客户端网络包处理器（Fabric 1.21.11）。
  *
  * <p>1.21.x 适配：收包用 {@code ClientPlayNetworking.registerReceiver(Type, handler)}，
  * 发包直接 {@code send(payload)}，不再手工构造 PacketByteBuf。</p>

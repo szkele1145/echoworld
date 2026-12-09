@@ -24,7 +24,7 @@ import java.util.List;
  */
 public final class WorldReplayCommands {
 
-    /** 注册到服务端命令树（Fabric 1.19.4 新命令 API）。 */
+    /** 注册到服务端命令树（Fabric 1.19.2 新命令 API）。 */
     public static void register(CommandDispatcher<ServerCommandSource> dispatcher) {
         dispatcher.register(CommandManager.literal("wr")
                 .requires(src -> src.hasPermissionLevel(2))

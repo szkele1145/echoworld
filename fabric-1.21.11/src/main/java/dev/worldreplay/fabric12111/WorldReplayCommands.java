@@ -3,12 +3,10 @@ package dev.worldreplay.fabric12111;
 import com.mojang.brigadier.CommandDispatcher;
 import com.mojang.brigadier.arguments.StringArgumentType;
 import dev.worldreplay.core.event.EventDecoder;
+import dev.worldreplay.fabric12111.WorldReplayPermissions;
 import net.minecraft.server.command.CommandManager;
-import dev.worldreplay.fabric12111.WorldReplayPermissions;
 import net.minecraft.server.command.ServerCommandSource;
-import dev.worldreplay.fabric12111.WorldReplayPermissions;
 import net.minecraft.text.Text;
-import dev.worldreplay.fabric12111.WorldReplayPermissions;
 
 import java.nio.file.Files;
 import java.util.List;
@@ -26,7 +24,7 @@ import java.util.List;
  */
 public final class WorldReplayCommands {
 
-    /** 注册到服务端命令树（Fabric 1.21.8 新命令 API）。 */
+    /** 注册到服务端命令树（Fabric 1.21.11 新命令 API）。 */
     public static void register(CommandDispatcher<ServerCommandSource> dispatcher) {
         dispatcher.register(CommandManager.literal("wr")
                 .requires(src -> WorldReplayPermissions.isOperator(src))

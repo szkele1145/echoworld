@@ -13,7 +13,7 @@ import net.minecraft.util.Formatting;
 import java.util.List;
 
 /**
- * 录制库 GUI（客户端 Fabric 1.21.8）。
+ * 录制库 GUI（客户端 Fabric 1.21.11）。
  *
  * <p>收到服务端 {@code record_list} 后显示录制文件列表；点击条目选中，
  * 支持回放/删除/重命名选中项，滚轮滚动列表。</p>

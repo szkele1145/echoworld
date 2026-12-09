@@ -13,7 +13,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 /**
- * 客户端网络包处理器（Fabric 1.19.4）。
+ * 客户端网络包处理器（Fabric 1.19.2）。
  *
  * <p>接收服务端下发的三类包：
  * <ul>

@@ -11,7 +11,7 @@ import java.util.Map;
 import java.util.concurrent.ConcurrentHashMap;
 
 /**
- * 客户端回放可视化（Fabric 1.19.4）。
+ * 客户端回放可视化（Fabric 1.19.2）。
  *
  * <p>重组分片录制数据，通过 {@link dev.worldreplay.core.event.EventDecoder} 解码为 core
  * {@code Event}，按 tick 播放；当前版本把回放事件打印到日志，图形化可视化留待后续扩展。</p>
